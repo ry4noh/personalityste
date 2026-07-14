@@ -1,0 +1,31 @@
+# Spark — Stage 1 personality prototype
+
+A mobile-first, single-trait personality game designed around a 390 × 844 px viewport. It explores a participant's “follow-through style” through five statements, supports a guided result conversation, and only leads to contact collection after explicit interest.
+
+## Run locally
+
+Requires Node.js 20.19+ or 22.12+.
+
+```bash
+npm install
+npm run dev
+```
+
+For a production check:
+
+```bash
+npm run lint
+npm run build
+```
+
+The generated `dist` folder can be deployed directly, or the repository can be imported into Vercel with the Vite preset.
+
+## Prototype scoring
+
+Each answer is worth 0–4 points, for a total of 0–20. The final item is reverse-scored:
+
+- 0–6: **The Spark Chaser** — spontaneous starter
+- 7–13: **The Momentum Maker** — flexible achiever
+- 14–20: **The Steady Builder** — consistent finisher
+
+This is intentionally a lightweight engagement prototype, not a validated psychometric assessment. Contacts and results are stored only in the visitor's browser under `spark-prototype-result`; there is no backend submission yet.
