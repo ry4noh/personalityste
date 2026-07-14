@@ -1,0 +1,57 @@
+{
+  "questions": [
+    { "question": "I am always prepared.", "emoji": "🎒" },
+    { "question": "I pay attention to details.", "emoji": "🔎" },
+    { "question": "I get chores done right away.", "emoji": "✨" },
+    { "question": "I follow a schedule.", "emoji": "📅" },
+    { "question": "I put off things I’m supposed to do.", "emoji": "🙈", "reverse": true }
+  ],
+  "responseOptions": [
+    { "label": "Very much like me", "short": "Definitely", "emoji": "🤩", "value": 4 },
+    { "label": "Mostly like me", "short": "Mostly", "emoji": "🙂", "value": 3 },
+    { "label": "Somewhat like me", "short": "Sometimes", "emoji": "😐", "value": 2 },
+    { "label": "Not really like me", "short": "Not really", "emoji": "🤔", "value": 1 },
+    { "label": "Not like me at all", "short": "Not at all", "emoji": "🙅", "value": 0 }
+  ],
+  "profiles": [
+    {
+      "max": 6,
+      "name": "The Last-Minute Chiongster",
+      "label": "Pressure-powered starter",
+      "copy": "You often find your best energy when a deadline feels real. Whether it’s an assignment, group project or personal goal, you can move fast when it matters — your next step is starting before the last-minute rush.",
+      "color": "#ff7b61",
+      "soft": "#fff0eb",
+      "strengths": ["Sharp under pressure", "Adapts when plans change"],
+      "growth": ["Start with just 10 minutes", "Set a deadline before the deadline"],
+      "icon": "Zap"
+    },
+    {
+      "max": 13,
+      "name": "The Can-Juggle One",
+      "label": "Flexible all-rounder",
+      "copy": "You’re used to balancing different demands — school or work, friends, family and everything in between. You get important things done while staying flexible, especially when the goal feels meaningful.",
+      "color": "#6c5ce7",
+      "soft": "#eeebff",
+      "strengths": ["Balances competing priorities", "Reliable when it matters"],
+      "growth": ["Choose your top task first", "Protect distraction-free time"],
+      "icon": "BatteryCharging"
+    },
+    {
+      "max": 20,
+      "name": "The Swee Swee Planner",
+      "label": "Consistent finisher",
+      "copy": "You like knowing what needs to be done and getting it sorted. From assignments and CCA commitments to everyday responsibilities, plans and routines help you stay on track.",
+      "color": "#08a88a",
+      "soft": "#e5faf4",
+      "strengths": ["Prepared and dependable", "Strong follow-through"],
+      "growth": ["Leave space for flexibility", "Rest without feeling unproductive"],
+      "icon": "Target"
+    }
+  ],
+  "traits": [
+    ["Openness", "Compass"],
+    ["Social energy", "MessageCircle"],
+    ["Agreeableness", "Heart"],
+    ["Emotional style", "Star"]
+  ]
+}

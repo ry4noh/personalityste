@@ -1,6 +1,6 @@
-# Spark — Stage 1 personality prototype
+# Personality Play — Stage 1 personality prototype
 
-A mobile-first, single-trait personality game designed around a 390 × 844 px viewport. It explores a participant's “follow-through style” through five statements, supports a guided result conversation, and only leads to contact collection after explicit interest.
+A mobile-first personality game designed around a 390 × 844 px viewport. It explores a participant's “follow-through style” through five scored statements. Interested participants can then provide their demographics and phone number for a personal follow-up.
 
 ## Run locally
 
@@ -24,8 +24,18 @@ The generated `dist` folder can be deployed directly, or the repository can be i
 
 Each answer is worth 0–4 points, for a total of 0–20. The final item is reverse-scored:
 
-- 0–6: **The Spark Chaser** — spontaneous starter
-- 7–13: **The Momentum Maker** — flexible achiever
-- 14–20: **The Steady Builder** — consistent finisher
+- 0–6: **The Last-Minute Chiongster** — pressure-powered starter
+- 7–13: **The Can-Juggle One** — flexible all-rounder
+- 14–20: **The Swee Swee Planner** — consistent finisher
 
-This is intentionally a lightweight engagement prototype, not a validated psychometric assessment. Contacts and results are stored only in the visitor's browser under `spark-prototype-result`; there is no backend submission yet.
+This is intentionally a lightweight engagement prototype, not a validated psychometric assessment. Interested participants' details are submitted to a private Supabase table.
+
+## Supabase setup
+
+1. Create a Supabase project.
+2. Open its SQL Editor and run `supabase/schema.sql`.
+3. Copy `.env.example` to `.env`.
+4. Add the project's URL and publishable key to `.env`.
+5. Restart the development server.
+
+The included policy permits public inserts with contact consent but does not permit public reads, updates, or deletes. Review submissions through the private Supabase Table Editor.
