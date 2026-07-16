@@ -7,7 +7,7 @@ create table if not exists public.survey_leads (
   relationship_status text not null,
   religion text not null,
   phone text not null,
-  productivity_style text not null,
+  result_style text not null,
   assessment_score smallint not null check (assessment_score between 0 and 20),
   contact_consent boolean not null default false
 );

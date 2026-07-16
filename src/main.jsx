@@ -119,7 +119,7 @@ function Result({ profile, onInterested, onDecline, onRetake }) {
       <section className="result-hero" style={{ '--accent': profile.color, '--soft': profile.soft }}>
         <div className="confetti">✦ <i>●</i> + <b>✦</b></div>
         <Character profile={profile} small />
-        <div className="eyebrow">Your productivity style is</div>
+        <div className="eyebrow">Your stress response style is</div>
         <h1>{profile.name}</h1>
         <div className="profile-label"><Icon size={15} /> {profile.label}</div>
         <p>{profile.copy}</p>
@@ -190,7 +190,7 @@ function Saved({ profile, onHome }) {
         <div className="eyebrow">Details saved</div>
         <h1>Thanks for your interest!</h1>
         <p>Your details have been noted for a personal follow-up about the full personality experience.</p>
-        <div className="mini-result"><Character profile={profile} small /><div><span>Your follow-through style</span><b>{profile.name}</b></div></div>
+        <div className="mini-result"><Character profile={profile} small /><div><span>Your stress response style</span><b>{profile.name}</b></div></div>
       </section>
       <footer className="bottom-action"><button className="primary" onClick={onHome}>Finish <Check size={20} /></button></footer>
     </Shell>
@@ -205,7 +205,7 @@ function Goodbye({ profile, onHome, onChangeMind }) {
         <div className="eyebrow">All done</div>
         <h1>Thanks for giving it a go.</h1>
         <p>Your result is yours to keep. No details have been collected, and there’s no pressure to continue.</p>
-        <div className="mini-result"><Character profile={profile} small /><div><span>Your follow-through style</span><b>{profile.name}</b></div></div>
+        <div className="mini-result"><Character profile={profile} small /><div><span>Your stress response style</span><b>{profile.name}</b></div></div>
       </section>
       <footer className="bottom-action goodbye-actions">
         <button className="primary" onClick={onChangeMind}>Back to my result <ArrowRight size={20} /></button>
@@ -238,7 +238,7 @@ function App() {
       relationship_status: form.relationship,
       religion: form.religion,
       phone: form.phone.trim(),
-      productivity_style: profile.name,
+      result_style: profile.name,
       assessment_score: total,
       contact_consent: true,
     });

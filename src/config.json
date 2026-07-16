@@ -1,10 +1,10 @@
 {
   "questions": [
-    { "question": "I am always prepared.", "emoji": "🎒" },
-    { "question": "I pay attention to details.", "emoji": "🔎" },
-    { "question": "I get chores done right away.", "emoji": "✨" },
-    { "question": "I follow a schedule.", "emoji": "📅" },
-    { "question": "I put off things I’m supposed to do.", "emoji": "🙈", "reverse": true }
+    { "question": "When something doesn’t go as planned, I find it difficult to stop thinking about it.", "emoji": "🔄", "measures": "Rumination" },
+    { "question": "I tend to worry about things before they happen.", "emoji": "💭", "measures": "Anticipatory anxiety" },
+    { "question": "When I’m under stress, it becomes hard for me to relax.", "emoji": "🫨", "measures": "Stress recovery" },
+    { "question": "Small setbacks can affect my mood for the rest of the day.", "emoji": "🌦️", "measures": "Emotional reactivity" },
+    { "question": "I often feel overwhelmed when several things happen at once.", "emoji": "🌊", "measures": "Emotional resilience under pressure" }
   ],
   "responseOptions": [
     { "label": "Very much like me", "short": "Definitely", "emoji": "🤩", "value": 4 },
@@ -16,42 +16,42 @@
   "profiles": [
     {
       "max": 6,
-      "name": "The Last-Minute Chiongster",
-      "label": "Pressure-powered starter",
-      "copy": "You come alive when a deadline feels real. You adapt fast and deliver under pressure.",
-      "color": "#ff7b61",
-      "soft": "#fff0eb",
-      "strengths": ["Sharp under pressure", "Adapts when plans change"],
-      "growth": ["Start with just 10 minutes", "Set a deadline before the deadline"],
-      "icon": "Zap"
+      "name": "The Steady One",
+      "label": "Grounded responder",
+      "copy": "Stress may show up, but it usually doesn’t stay for long. You tend to regain your balance and move forward.",
+      "color": "#08a88a",
+      "soft": "#e5faf4",
+      "strengths": ["Keeps calm under pressure", "Recovers from setbacks"],
+      "growth": ["Notice stress before it builds", "Make space for your feelings"],
+      "icon": "Target"
     },
     {
       "max": 13,
-      "name": "The Can-Juggle One",
-      "label": "Flexible all-rounder",
-      "copy": "You balance many demands while staying flexible. When something matters, you get it done.",
+      "name": "The Bounce-Back One",
+      "label": "Responsive balancer",
+      "copy": "You feel pressure when it comes, but you can usually work through it and find your footing again.",
       "color": "#6c5ce7",
       "soft": "#eeebff",
-      "strengths": ["Balances competing priorities", "Reliable when it matters"],
-      "growth": ["Choose your top task first", "Protect distraction-free time"],
+      "strengths": ["Aware of changing emotions", "Adapts after challenges"],
+      "growth": ["Build a reliable reset routine", "Talk things through earlier"],
       "icon": "BatteryCharging"
     },
     {
       "max": 20,
-      "name": "The Swee Swee Planner",
-      "label": "Consistent finisher",
-      "copy": "You like things sorted. Plans and routines help you stay on track and follow through.",
-      "color": "#08a88a",
-      "soft": "#e5faf4",
-      "strengths": ["Prepared and dependable", "Strong follow-through"],
-      "growth": ["Leave space for flexibility", "Rest without feeling unproductive"],
-      "icon": "Target"
+      "name": "The Feels-It-Deep One",
+      "label": "Sensitive responder",
+      "copy": "You notice stress strongly and may need more time to settle after a difficult or demanding moment.",
+      "color": "#ff7b61",
+      "soft": "#fff0eb",
+      "strengths": ["Emotionally aware", "Sensitive to people and situations"],
+      "growth": ["Break pressure into smaller steps", "Reach out before it feels too much"],
+      "icon": "Heart"
     }
   ],
   "traits": [
     ["Openness", "Compass"],
     ["Social energy", "MessageCircle"],
     ["Agreeableness", "Heart"],
-    ["Emotional style", "Star"]
+    ["Follow-through style", "Target"]
   ]
 }
